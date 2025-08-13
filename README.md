@@ -1,3 +1,9 @@
+# Author: Sunday Justice Gabriel
+
+## ERC20 Token Contract
+
+* I was able to add more function to the ERC20 token after taking the ERC20 course from Patrick Updraft and also did some test cases.
+
 ## Foundry
 
 **Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
